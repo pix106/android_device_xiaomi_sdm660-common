@@ -400,12 +400,6 @@ vendor/lib/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_vendor|bcc4e1a938bebdc
 vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_vendor|cea24c38d54e75c3a03cdfc4b5f65a9c1f37813d
 vendor/lib64/libdpmqmihal.so|4e8ed4a61273d5023d4bab93077cf5d5e93508dc
 
-# Dirac - from jasmine QKQ1.190910.002 V11.0.23.0.QDIMIXM
-vendor/etc/diracmobile.config|88fa19095df9e256f0af510df266f749bf60e258
-vendor/etc/diracvdd.bin|f9b07ace60490649c44411504909c7bf8bc73d59
-vendor/lib/libDiracAPI_SHARED.so|42b49679d38eca93fead05ea06ddbdc8108fd4b1
-vendor/lib/soundfx/libdirac.so|921cce1c9776c3afa3288fe01b26440f280ab6b1
-
 # DRM - from Zebra/helios/helios:13/13-22-18.00-TG-U02-STD-HEL-04/84:user/release-keys
 vendor/bin/qseecomd|5333351a5f3a7ed85e9b6c7137a885bb115c7116
 vendor/etc/gpfspath_oem_config.xml|7aeade35b0bbe27530f6aca8c1ed5192a7acf59d
