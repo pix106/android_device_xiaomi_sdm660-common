@@ -105,9 +105,6 @@ vendor/lib64/soundfx/libqcreverb.so|b1aafb3714b6e11ad2bb84dd554c803f8d677ace
 vendor/lib64/soundfx/libqcvirt.so|f6d5cb5b5b10c4c0e2064b4a027c40b5b8b78709
 vendor/lib64/soundfx/libshoebox.so|c88c36d90d3a54dea8e3ef08114598942810ac28
 
-# Audio FX modules - from lavender QKQ1.190910.002 V12.5.7.0.QFGCNXM
-vendor/lib/soundfx/libmisoundfx.so|569ee2df586e95116b79cfb3d89429f2032a7a76
-
 # Alarm - from Zebra/helios/helios:14/14-32-12.00-UG-U00-STD-HEL-04/15:user/release-keys
 system_ext/app/PowerOffAlarm/PowerOffAlarm.apk|286b697582224fa492b0b433b0fa2dffce44a755
 system_ext/framework/vendor.qti.hardware.alarm-V1.0-java.jar|2cff0d9993e6f51e7095f43eb71014eea7cd4ea2
