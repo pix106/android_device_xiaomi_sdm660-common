@@ -102,9 +102,6 @@ PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     android.hardware.bluetooth.audio-impl
 
-# Boot animation
-TARGET_BOOTANIMATION_SIZE := 1080p
-
 # Camera
 PRODUCT_PACKAGES += \
     android.hardware.camera.provider-service_32.lineage
