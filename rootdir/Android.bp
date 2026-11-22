@@ -83,7 +83,7 @@ prebuilt_etc {
 prebuilt_etc {
     name: "init.uclamp.rc",
     src: "etc/init.uclamp.rc",
-    sub_dir: "init",
+    sub_dir: "init/hw",
     vendor: true,
 }
 
