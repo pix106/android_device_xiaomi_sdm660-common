@@ -328,9 +328,6 @@ PRODUCT_PACKAGES += \
     SDM660TelephonyOverlay \
     SDM660WifiOverlay
 
-# RRO configuration
-TARGET_USES_RRO := true
-
 # Partitions
 PRODUCT_PACKAGES += \
     vendor_bt_firmware_mountpoint \
