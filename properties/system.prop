@@ -49,7 +49,6 @@ debug.cpurend.vsync=false
 # Display
 debug.performance.tuning=1
 persist.demo.hdmirotationlock=false
-persist.hwc.enable_vds=1
 ro.qualcomm.cabl=0
 sdm.debug.disable_skip_validate=1
 debug.renderengine.backend=skiaglthreaded
