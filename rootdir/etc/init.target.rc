@@ -530,12 +530,6 @@ service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
 #    user system
 #    group system
 
-service seempd /system/bin/seempd
-    class late_start
-    user system
-    group system sdcard_rw
-    socket seempdw dgram 0666 system system
-
 on property:sys.boot_completed=1
     # Enable EAS
     write /proc/sys/kernel/sched_energy_aware 1
