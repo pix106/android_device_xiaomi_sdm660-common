@@ -26,4 +26,4 @@
 /dev/block/bootdevice/by-name/boot                                  /boot                  emmc    defaults                                                                                          defaults
 /dev/block/bootdevice/by-name/recovery                              /recovery              emmc    defaults                                                                                          recoveryonly
 /devices/platform/soc/*.ssusb/*.dwc3/xhci-hcd.*.auto*               /storage/usbotg        auto    nosuid,nodev                                                                                      wait,voldmanaged=usbotg:auto
-/devices/platform/soc/c084000.sdhci/mmc_host*                       /storage/sdcard1       auto    nosuid,nodev                                                                                      wait,voldmanaged=sdcard1:auto,encryptable=userdata
+/devices/platform/soc/c084000.sdhci/mmc_host*                       /storage/sdcard1       auto    nosuid,nodev                                                                                      wait,voldmanaged=sdcard1:auto
