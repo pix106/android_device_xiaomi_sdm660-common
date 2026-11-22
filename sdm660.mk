@@ -216,7 +216,6 @@ $(call soong_config_set,libinit,vendor_init_lib,//$(COMMON_PATH):libinit_sdm660)
 
 PRODUCT_PACKAGES += \
     init.class_main.sh \
-    init.goodix.sh \
     init.qcom.post_boot.sh \
     init.qcom.early_boot.sh \
     init.qcom.sensors.sh \
