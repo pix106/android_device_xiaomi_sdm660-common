@@ -3,7 +3,7 @@ package {
 }
 
 runtime_resource_overlay {
-    name: "SDM660DeviceAsWebcam",
+    name: "SDM660DeviceAsWebcamOverlay",
     certificate: "platform",
     product_specific: true,
 }
