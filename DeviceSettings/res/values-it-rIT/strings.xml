@@ -21,10 +21,6 @@
 
     <string name="display_title">Display</string>
 
-    <!-- Mi Note 3 Settings -->
-    <string name="jason_pref_title">Impostazioni dispositivo</string>
-    <string name="jason_pref_summary">Impostazioni aggiuntive per Mi Note 3</string>
-
     <!-- Notification LED brightness -->
     <string name="notification_title">LED di notifica</string>
     <string name="notification_led_title">Luminosità LED</string>

@@ -17,7 +17,6 @@
 package org.lineageos.settings.device;
 
 import android.content.Intent;
-import android.content.pm.PackageManager;
 import android.os.Bundle;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
@@ -25,13 +24,10 @@ import androidx.preference.PreferenceCategory;
 import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 
 import org.lineageos.settings.device.speaker.ClearSpeakerActivity;
-import org.lineageos.settings.device.preferences.SecureSettingListPreference;
 import org.lineageos.settings.device.preferences.SecureSettingSwitchPreference;
 import org.lineageos.settings.device.preferences.VibrationSeekBarPreference;
 import org.lineageos.settings.device.preferences.NotificationLedSeekBarPreference;
 import org.lineageos.settings.device.preferences.CustomSeekBarPreference;
-
-import java.lang.Math.*;
 
 public class DeviceSettings extends SettingsBasePreferenceFragment implements
         Preference.OnPreferenceChangeListener {
@@ -65,15 +61,10 @@ public class DeviceSettings extends SettingsBasePreferenceFragment implements
     public static final int MIN_LED = 1;
     public static final int MAX_LED = 255;
 
-    private static final String CATEGORY_DISPLAY = "display";
-
     private static final String CATEGORY_HALL_WAKEUP = "hall_wakeup";
     public static final String PREF_HALL_WAKEUP = "hall";
     public static final String HALL_WAKEUP_PATH = "/sys/module/hall/parameters/hall_toggle";
 
-    private static final String DEVICE_JASON_PACKAGE_NAME = "org.lineageos.settings.devicex";
-    private static final String PREF_DEVICE_JASON = "device_jason";
-    
     private static final String PREF_CLEAR_SPEAKER = "clear_speaker_settings";
     private Preference mClearSpeakerPref;
 
@@ -127,12 +118,6 @@ public class DeviceSettings extends SettingsBasePreferenceFragment implements
         } else {
           gainCategory.removePreference(findPreference(PREF_MIC_GAIN));
         }
-        // Display Category
-        PreferenceCategory displayCategory = (PreferenceCategory) findPreference(CATEGORY_DISPLAY);
-        // Jason Settings
-        if (isAppNotInstalled(DEVICE_JASON_PACKAGE_NAME)) {
-            displayCategory.removePreference(findPreference(PREF_DEVICE_JASON));
-        }
         //FPS Info
         SecureSettingSwitchPreference fpsInfo = (SecureSettingSwitchPreference) findPreference(PREF_KEY_FPS_INFO);
         fpsInfo.setOnPreferenceChangeListener(this);
@@ -148,8 +133,7 @@ public class DeviceSettings extends SettingsBasePreferenceFragment implements
 
         if (FileUtils.fileWritable(USB_FASTCHARGE_PATH)) {
             mFastcharge = (SecureSettingSwitchPreference) findPreference(PREF_USB_FASTCHARGE);
-            mFastcharge.setEnabled(Fastcharge.isSupported());
-            mFastcharge.setChecked(Fastcharge.isCurrentlyEnabled(this.getContext()));
+            mFastcharge.setChecked(Fastcharge.isCurrentlyEnabled());
             mFastcharge.setOnPreferenceChangeListener(new Fastcharge(getContext()));
         } else {
             getPreferenceScreen().removePreference(findPreference(CATEGORY_FASTCHARGE));
@@ -199,15 +183,5 @@ public class DeviceSettings extends SettingsBasePreferenceFragment implements
                 break;
         }
         return true;
-    }
-
-    private boolean isAppNotInstalled(String uri) {
-        PackageManager packageManager = getContext().getPackageManager();
-        try {
-            packageManager.getPackageInfo(uri, PackageManager.GET_ACTIVITIES);
-            return false;
-        } catch (PackageManager.NameNotFoundException e) {
-            return true;
-        }
     }
 }

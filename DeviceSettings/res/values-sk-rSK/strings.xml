@@ -19,10 +19,6 @@
 
     <string name="display_title">Displej</string>
 
-    <!-- Mi Note 3 Settings -->
-    <string name="jason_pref_title">Nastavenia zariadenia</string>
-    <string name="jason_pref_summary">Mi Note 3 rozšírené nastavenia</string>
-
     <!-- Notification LED brightness -->
     <string name="notification_title">Nortifikačná LED</string>
     <string name="notification_led_title">Jas</string>

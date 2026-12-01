@@ -19,10 +19,6 @@
 
     <string name="display_title">Layar</string>
 
-    <!-- Mi Note 3 Settings -->
-    <string name="jason_pref_title">Setelan layar</string>
-    <string name="jason_pref_summary">Setelan tambahan untuk layar</string>
-
     <!-- Notification LED brightness -->
     <string name="notification_title">LED Notifikasi</string>
     <string name="notification_led_title">Kecerahan LED</string>

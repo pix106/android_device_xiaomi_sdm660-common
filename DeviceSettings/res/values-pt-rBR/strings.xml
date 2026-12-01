@@ -19,10 +19,6 @@
 
     <string name="display_title">Tela</string>
 
-    <!-- Mi Note 3 Settings -->
-    <string name="jason_pref_title">Configurações do Aparelho</string>
-    <string name="jason_pref_summary">Configurações extras do Mi Note 3</string>
-
     <!-- Notification LED brightness -->
     <string name="notification_title">LED de notificação</string>
     <string name="notification_led_title">Brilho do LED de notificação</string>

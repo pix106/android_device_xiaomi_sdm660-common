@@ -19,10 +19,6 @@
 
     <string name="display_title">디스플레이</string>
 
-    <!-- Mi Note 3 Settings -->
-    <string name="jason_pref_title">디바이스 설정</string>
-    <string name="jason_pref_summary">미 노트 3 특화 고급 설정</string>
-
     <!-- Notification LED brightness -->
     <string name="notification_title">알림 LED</string>
     <string name="notification_led_title">LED 밝기</string>

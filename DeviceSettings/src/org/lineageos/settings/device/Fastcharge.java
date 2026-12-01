@@ -18,13 +18,8 @@
 package org.lineageos.settings.device;
 
 import android.content.Context;
-import android.content.SharedPreferences;
-import android.provider.Settings;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceChangeListener;
-import androidx.preference.PreferenceManager;
-
-import org.lineageos.settings.device.DeviceSettings;
 
 public class Fastcharge implements OnPreferenceChangeListener {
 
@@ -34,19 +29,8 @@ public class Fastcharge implements OnPreferenceChangeListener {
         mContext = context;
     }
 
-    public static String getFile() {
-        if (FileUtils.fileWritable(DeviceSettings.USB_FASTCHARGE_PATH)) {
-            return DeviceSettings.USB_FASTCHARGE_PATH;
-        }
-        return null;
-    }
-
-    public static boolean isSupported() {
-        return FileUtils.fileWritable(getFile());
-    }
-
-    public static boolean isCurrentlyEnabled(Context context) {
-        return FileUtils.getFileValueAsBoolean(getFile(), false);
+    public static boolean isCurrentlyEnabled() {
+        return FileUtils.getFileValueAsBoolean(DeviceSettings.USB_FASTCHARGE_PATH, false);
     }
 
     @Override

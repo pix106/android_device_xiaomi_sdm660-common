@@ -21,24 +21,17 @@ import android.content.Context;
 import android.content.Intent;
 import android.provider.Settings;
 
-import org.lineageos.settings.device.preferences.SecureSettingSwitchPreference;
-import java.lang.Math.*;
-
 public class BootReceiver extends BroadcastReceiver {
 
-    public static final  String EARPIECE_GAIN_PATH = "/sys/kernel/sound_control/earpiece_gain";
-    public static final  String HEADPHONE_GAIN_PATH = "/sys/kernel/sound_control/headphone_gain";
-    public static final  String MIC_GAIN_PATH = "/sys/kernel/sound_control/mic_gain";
-    
     public void onReceive(Context context, Intent intent) {
 
         // Audio Gain
         int gain = Settings.Secure.getInt(context.getContentResolver(),
                 DeviceSettings.PREF_HEADPHONE_GAIN, 0);
-        FileUtils.setValue(HEADPHONE_GAIN_PATH, gain + " " + gain);
-        FileUtils.setValue(MIC_GAIN_PATH, Settings.Secure.getInt(context.getContentResolver(),
+        FileUtils.setValue(DeviceSettings.HEADPHONE_GAIN_PATH, gain + " " + gain);
+        FileUtils.setValue(DeviceSettings.MIC_GAIN_PATH, Settings.Secure.getInt(context.getContentResolver(),
                 DeviceSettings.PREF_MIC_GAIN, 0));
-        FileUtils.setValue(EARPIECE_GAIN_PATH, Settings.Secure.getInt(context.getContentResolver(),
+        FileUtils.setValue(DeviceSettings.EARPIECE_GAIN_PATH, Settings.Secure.getInt(context.getContentResolver(),
                 DeviceSettings.PREF_EARPIECE_GAIN, 0));
 
         // Notification LED
