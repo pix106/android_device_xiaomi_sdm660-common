@@ -27,10 +27,6 @@
     <string name="notification_title">Notificación LED</string>
     <string name="notification_led_title">Brillo del LED</string>
 
-     <!-- Ambient Display -->
-    <string name="ambient_display">Pantalla ambiente</string>
-    <string name="advanced_doze_summary">Ajustes pantalla ambiente</string>
-
     <string name="hall_wakeup_title">Despertar con funda flip</string>
     <string name="hall_title">Activar levantamiento con funda flip</string>
     <string name="hall_wakeup_summary">Despertar dispositivo con una funda flip magnética</string>

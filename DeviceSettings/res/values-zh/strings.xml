@@ -19,10 +19,6 @@
 
     <string name="display_title">显示</string>
 
-    <!-- Ambient Display -->
-    <string name="ambient_display">Xiaomi Doze</string>
-    <string name="advanced_doze_summary">环境显示</string>
-
     <string name="vibration_title">触觉反馈</string>
     <string name="vibration_strength_title">强度</string>
 </resources>
